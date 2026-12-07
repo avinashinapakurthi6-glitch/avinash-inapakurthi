@@ -157,7 +157,7 @@ export const AboutSection: React.FC = () => {
 
   const stats = [
     { value: "8.7", label: "CGPA", icon: <GraduationCap className="w-6 h-6" />, suffix: "" },
-    { value: "5", label: "Projects", icon: <Briefcase className="w-6 h-6" />, suffix: "" },
+    { value: "6", label: "Projects", icon: <Briefcase className="w-6 h-6" />, suffix: "" },
     { value: "8", label: "Certifications", icon: <Award className="w-6 h-6" />, suffix: "+" },
     { value: "3", label: "Internships", icon: <UserCheck className="w-6 h-6" />, suffix: "" },
   ];
