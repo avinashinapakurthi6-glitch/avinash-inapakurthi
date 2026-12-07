@@ -27,6 +27,7 @@ interface Project {
   description: string;
   image: string;
   tech: string[];
+  liveUrl: string;
   github: string;
 }
 
@@ -37,47 +38,62 @@ export const ProjectsSection: React.FC = () => {
   const projects: Project[] = [
     {
       id: 1,
-      title: "BloodConnect",
+      title: "ISRO Geostationary Space Weather Center",
       description:
-        "A real-time emergency blood donation system featuring SOS broadcasting, donor availability queue, blood inventory tracking, and rule-based medical eligibility verification to support faster emergency response.",
-      image: "/images/project-bloodconnect.jpg",
-      tech: ["React", "Node.js", "Firebase", "Maps API"],
+        "An interactive space weather simulator that demonstrates geostationary satellite environments and space weather phenomena through visual simulations. Designed to make complex space science concepts easier to explore and understand.",
+      image: "/images/project-isro-space-weather.png",
+      tech: ["Space Science", "ML Forecasting", "TFT / XGBoost", "Telemetry"],
+      liveUrl: "https://isro-geostationary-space-weather-ce.vercel.app/",
       github: "https://github.com/avinashinapakurthi6-glitch",
     },
     {
       id: 2,
-      title: "Hospital Availability System",
+      title: "FinAura AI",
       description:
-        "A web application that suggests nearby hospitals with address, contact details, Aarogyasri availability, and provides guidance on symptoms, prevention, and precautionary measures for users.",
-      image: "/images/project-hospital.jpg",
-      tech: ["JavaScript", "HTML/CSS", "APIs", "MySQL"],
+        "A smart financial platform designed to make wealth management and advisory services more accessible. It analyzes customers' investment behaviour and spending habits to provide personalized, timely, and data-driven financial insights and recommendations.",
+      image: "/images/project-finaura.png",
+      tech: ["FinTech", "AI", "Financial Analytics"],
+      liveUrl: "https://finaura-rho.vercel.app/",
       github: "https://github.com/avinashinapakurthi6-glitch",
     },
     {
       id: 3,
-      title: "Code Review Assistant",
+      title: "SafeLink Pro",
       description:
-        "An AI-powered tool that automatically reviews code submissions, identifies syntax bugs, security flaws, and performance bottlenecks, providing actionable feedback to developers.",
-      image: "/images/project-code-review.jpg",
-      tech: ["TypeScript", "Node.js", "GPT-4 API", "Git"],
+        "A women’s safety platform that enables real-time location tracking and instant safety alerts to parents or trusted contacts. Designed to improve personal security through live monitoring and emergency notifications.",
+      image: "/images/project-safelink-pro.png",
+      tech: ["Safety Tech", "Live GPS", "SOS Alerts", "Voice Guard"],
+      liveUrl: "https://safelink-pro-gamma.vercel.app/",
       github: "https://github.com/avinashinapakurthi6-glitch",
     },
     {
       id: 4,
-      title: "AI Data Analyst",
+      title: "AI Code Review Assistant",
       description:
-        "An intelligent data exploration tool that processes datasets, automatically generates custom dashboards, and uses natural language queries to explain trends and anomalies.",
-      image: "/images/project-ai-analyst.jpg",
-      tech: ["Python", "Pandas", "Streamlit", "OpenAI API"],
+        "An AI-powered code review platform that analyzes source code, identifies potential bugs, detects coding issues, and provides intelligent suggestions to improve code quality, readability, and performance.",
+      image: "/images/project-ai-code-review.png",
+      tech: ["AI", "Static Analysis", "Git Diff", "Code Quality"],
+      liveUrl: "https://ai-code-review-assistant-rho-smoky.vercel.app/",
       github: "https://github.com/avinashinapakurthi6-glitch",
     },
     {
       id: 5,
-      title: "Client Portfolio",
+      title: "KSP-Sahayak",
       description:
-        "A high-fidelity developer portfolio platform for business clients, featuring interactive timelines, contact terminals, and customizable layouts.",
-      image: "/images/project-client-portfolio.jpg",
-      tech: ["React", "Vite", "Tailwind CSS", "GSAP"],
+        "An intelligent crime analytics platform designed to support law enforcement through conversational AI, criminal network analysis, crime pattern detection, and predictive insights. It helps investigators explore crime data, identify relationships, and make data-driven decisions for proactive crime prevention.",
+      image: "/images/project-ksp-sahayak.png",
+      tech: ["Crime Analytics", "Conversational AI", "Network Analysis", "Predictive Insights"],
+      liveUrl: "https://ksp-sahayak-hack.vercel.app/",
+      github: "https://github.com/avinashinapakurthi6-glitch",
+    },
+    {
+      id: 6,
+      title: "Spam Email Detector using NLP",
+      description:
+        "An NLP-based application that analyzes email content and identifies whether a message is spam or legitimate. It uses natural language processing techniques to detect suspicious patterns and improve email security.",
+      image: "/images/project-spam-detector.png",
+      tech: ["NLP", "Naive Bayes", "TF-IDF", "Email Security"],
+      liveUrl: "https://spam-email-detector-using-nlp.vercel.app/",
       github: "https://github.com/avinashinapakurthi6-glitch",
     },
   ];
@@ -128,23 +144,29 @@ export const ProjectsSection: React.FC = () => {
             Featured <span className="text-gradient">Projects</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            Explore a collection of web platforms, automated algorithms, and database systems.
+            Explore a collection of live AI platforms, interactive simulations, and data-driven web applications.
           </p>
         </div>
 
         {/* Carousel Frame */}
         <div className="project-card relative max-w-5xl mx-auto glass rounded-2xl border border-cyber-border overflow-hidden cyber-border">
-          <div className="grid lg:grid-cols-2 min-h-[400px]">
+          <div className="grid lg:grid-cols-2 min-h-[420px]">
             {/* Visual Panel */}
-            <div className="relative overflow-hidden h-64 lg:h-auto border-b lg:border-b-0 lg:border-r border-cyber-border">
+            <a
+              href={projects[activeIdx].liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Open ${projects[activeIdx].title} live application`}
+              className="group relative overflow-hidden h-64 sm:h-80 lg:h-auto bg-cyber-void border-b lg:border-b-0 lg:border-r border-cyber-border flex items-center justify-center"
+            >
               <img
                 src={projects[activeIdx].image}
-                alt={projects[activeIdx].title}
-                className="w-full h-full object-cover transition-all duration-700 scale-100 hover:scale-105"
+                alt={`${projects[activeIdx].title} screenshot`}
+                className="w-full h-full object-cover object-top transition-transform duration-700 scale-100 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-cyber-void/80 to-transparent pointer-events-none" />
-              <div className="absolute inset-0 scanline opacity-30 pointer-events-none" />
-            </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-cyber-void/60 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 scanline opacity-20 pointer-events-none" />
+            </a>
 
             {/* Details Panel */}
             <div className="p-8 sm:p-12 flex flex-col justify-between">
@@ -173,29 +195,42 @@ export const ProjectsSection: React.FC = () => {
               </div>
 
               {/* Action and Navigation button rows */}
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 border-t border-cyber-border/50 pt-6">
-                {/* GitHub link button */}
-                <a
-                  href={projects[activeIdx].github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg bg-cyber-navy border border-cyber-cyan/30 text-cyber-cyan hover:bg-cyber-cyan/20 hover:text-white transition-colors cursor-pointer"
-                >
-                  <Github className="w-5 h-5" />
-                  <span>Repository</span>
-                  <ExternalLink className="w-4 h-4" />
-                </a>
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-cyber-border/50 pt-6">
+                {/* Action links */}
+                <div className="flex flex-wrap items-center gap-3">
+                  <a
+                    href={projects[activeIdx].liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-cyber-cyan/15 border border-cyber-cyan/50 text-cyber-cyan hover:bg-cyber-cyan hover:text-cyber-void font-medium transition-colors cursor-pointer"
+                  >
+                    <span>Live Demo</span>
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                  <a
+                    href={projects[activeIdx].github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub profile"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-cyber-navy border border-cyber-border text-gray-300 hover:border-cyber-cyan/40 hover:text-cyber-cyan transition-colors cursor-pointer"
+                  >
+                    <Github className="w-4 h-4" />
+                    <span>GitHub</span>
+                  </a>
+                </div>
 
                 {/* Navigation Controls */}
                 <div className="flex items-center gap-3 self-end sm:self-auto">
                   <button
                     onClick={prevSlide}
+                    aria-label="Previous project"
                     className="p-2 rounded-lg bg-cyber-navy border border-cyber-border text-gray-400 hover:text-cyber-cyan hover:border-cyber-cyan/50 transition-colors cursor-pointer"
                   >
                     <ChevronLeft className="w-5 h-5" />
                   </button>
                   <button
                     onClick={nextSlide}
+                    aria-label="Next project"
                     className="p-2 rounded-lg bg-cyber-navy border border-cyber-border text-gray-400 hover:text-cyber-cyan hover:border-cyber-cyan/50 transition-colors cursor-pointer"
                   >
                     <ChevronRight className="w-5 h-5" />

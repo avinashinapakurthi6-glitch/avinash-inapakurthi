@@ -1,0 +1,27 @@
+1. isro geo stationary space weather center - https://isro-geostationary-space-weather-ce.vercel.app/  
+
+An interactive space weather simulator that demonstrates geostationary satellite environments and space weather phenomena through visual simulations. Designed to make complex space science concepts easier to explore and understand. 
+
+
+2 . Finaura AI - https://finaura-rho.vercel.app/   
+
+A smart financial platform designed to make wealth management and advisory services more accessible. It analyzes customers' investment behaviour and spending habits to provide personalized, timely, and data-driven financial insights and recommendations.
+
+Category: FinTech | AI | Financial Analytics
+
+
+3.safelink pro - https://safelink-pro-gamma.vercel.app/   
+A women’s safety platform that enables real-time location tracking and instant safety alerts to parents or trusted contacts. Designed to improve personal security through live monitoring and emergency notifications. 
+
+4. AI code review assistant - https://ai-code-review-assistant-rho-smoky.vercel.app/
+
+An AI-powered code review platform that analyzes source code, identifies potential bugs, detects coding issues, and provides intelligent suggestions to improve code quality, readability, and performance.
+
+5. ksp-sahayak - https://ksp-sahayak-hack.vercel.app/
+
+An intelligent crime analytics platform designed to support law enforcement through conversational AI, criminal network analysis, crime pattern detection, and predictive insights. It helps investigators explore crime data, identify relationships, and make data-driven decisions for proactive crime prevention. 
+
+6. spam email detector using nlp - https://spam-email-detector-using-nlp.vercel.app/
+
+
+ An NLP-based application that analyzes email content and identifies whether a message is spam or legitimate. It uses natural language processing techniques to detect suspicious patterns and improve email security. 
